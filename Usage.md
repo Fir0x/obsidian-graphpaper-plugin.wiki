@@ -38,7 +38,25 @@ functions:
     def: sin(x)
 ```
 
+# Predefined functions
+
+- `sqrt`
+- `log`
+- `cos`
+- `acos`
+- `sin`
+- `asin`
+- `tan`
+- `atan`
+
 # Constants
+
+## Predefined constants
+
+- `e`
+- `pi`
+
+## Custom constants
 
 It is possible to define constants with names. The syntax is as follow:
 
@@ -52,7 +70,7 @@ constants:
       step: 0.01
 ```
 
-The `name` can be used in your function definition to use the constant.\
+The `name` can be used in your function definition to use the constant. It cannot be a name used by a predefined constant.\
 The `value` is the original value of the constant.
 
 `range` is optional and can be used to have dynamic plots.
