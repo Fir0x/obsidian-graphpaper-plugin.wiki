@@ -38,7 +38,7 @@ functions:
     def: sin(x)
 ```
 
-## Constants
+# Constants
 
 It is possible to define constants with names. The syntax is as follow:
 
@@ -83,7 +83,7 @@ sampleCount: 1000
 functions: a*x+b
 ```
 
-## Options
+# Options
 
 Plot options can be configured using the `options` field:
 ```
@@ -99,7 +99,7 @@ Each options will describe its syntax relative to the `options` field.
 
 **Every option and option parameter is optional.**
 
-### View
+## View
 
 The `view` options are used to configure the viewport:
 ```
@@ -108,7 +108,7 @@ options:
     [...]
 ```
 
-#### Axes
+### Axes
 
 The `xAxis` and `yAxis` options are for configuring how the axes behave:
 ```options;
